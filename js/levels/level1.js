@@ -153,7 +153,7 @@ export default {
         }
 
         if (cell.type === 'sisyphus') {
-            this.engineAPI?.fail('C\'est Sisyphe... courage, cliquez sur les appareils Mirion restants !');
+            this.engineAPI?.fail('C\'est Sisyphe..., cliquez sur les appareils Mirion restants !');
             return;
         }
 
